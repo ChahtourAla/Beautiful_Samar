@@ -16,7 +16,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata = {
-  title: "4 U Nour",
+  title: "4 U Samar",
   description: "Something small, and honest.",
 };
 
